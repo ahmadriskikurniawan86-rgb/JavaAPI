@@ -1,0 +1,15 @@
+001,Laptop A,2,8500000
+002,Mouse Gaming,5,250000
+003,Keyboard Mekanik,1,1800000
+004,Monitor 24 inch,3,1950000
+005,Headset Bluetooth,10,350000
+006,Webcam HD,1,400000
+007,SSD 512GB,4,900000
+,Handphone,1,7000000
+009,Flashdisk 64GB,1,50000 // Baris ini akan diproses, Qty
+10,Powerbank,2,300000
+11,Router WiFi,1,450000
+12,Speaker Portable,2,800000
+13,Meja Ergonomis,1,2500000
+DataTidakValid-123456
+015,Kabel USB,100,50000
